@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T13:51:55.727Z",
+  "lastUpdated": "2026-12-03T16:32:52.182Z",
   "feeds": [
     {
       "id": "aitimes",
@@ -7,7 +7,7 @@
       "ok": true,
       "count": 50,
       "recent24h": 34,
-      "newestAt": "2026-12-02T09:15:55.000Z",
+      "newestAt": "2026-12-03T09:20:57.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -15,8 +15,8 @@
       "name": "OpenAI",
       "ok": true,
       "count": 88,
-      "recent24h": 1,
-      "newestAt": "2026-12-01T16:30:00.000Z",
+      "recent24h": 3,
+      "newestAt": "2026-12-03T14:00:00.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -24,8 +24,8 @@
       "name": "MIT Technology Review AI",
       "ok": true,
       "count": 10,
-      "recent24h": 1,
-      "newestAt": "2026-12-01T15:00:00.000Z",
+      "recent24h": 2,
+      "newestAt": "2026-12-03T14:00:00.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -33,8 +33,8 @@
       "name": "매일경제 경제",
       "ok": true,
       "count": 50,
-      "recent24h": 50,
-      "newestAt": "2026-12-02T13:43:04.000Z",
+      "recent24h": 41,
+      "newestAt": "2026-12-03T10:48:16.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -43,7 +43,7 @@
       "ok": true,
       "count": 50,
       "recent24h": 50,
-      "newestAt": "2026-12-02T13:34:41.000Z",
+      "newestAt": "2026-12-03T15:44:42.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -51,7 +51,7 @@
       "name": "미 연준 보도자료",
       "ok": true,
       "count": 14,
-      "recent24h": 1,
+      "recent24h": 0,
       "newestAt": "2026-12-01T21:00:00.000Z",
       "consecutiveFailures": 0
     },
@@ -60,8 +60,8 @@
       "name": "플래텀",
       "ok": true,
       "count": 30,
-      "recent24h": 0,
-      "newestAt": "2026-12-01T08:48:04.000Z",
+      "recent24h": 2,
+      "newestAt": "2026-12-03T00:30:13.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -69,8 +69,8 @@
       "name": "Tubefilter",
       "ok": true,
       "count": 12,
-      "recent24h": 4,
-      "newestAt": "2026-12-02T02:40:59.000Z",
+      "recent24h": 3,
+      "newestAt": "2026-12-03T00:39:11.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -78,25 +78,26 @@
       "name": "YouTube 공식 블로그",
       "ok": true,
       "count": 11,
-      "recent24h": 2,
-      "newestAt": "2026-12-01T14:00:00.000Z",
+      "recent24h": 1,
+      "newestAt": "2026-12-03T11:00:00.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "weather-news",
       "name": "날씨 뉴스",
-      "ok": false,
-      "error": "HTTP 429",
-      "newestAt": "2026-12-01T15:00:00.000Z",
-      "consecutiveFailures": 1
+      "ok": true,
+      "count": 41,
+      "recent24h": 9,
+      "newestAt": "2026-12-03T13:08:29.000Z",
+      "consecutiveFailures": 0
     },
     {
       "id": "gov-support",
       "name": "정부지원정책",
       "ok": true,
       "count": 100,
-      "recent24h": 54,
-      "newestAt": "2026-12-02T11:57:33.000Z",
+      "recent24h": 51,
+      "newestAt": "2026-12-03T15:21:35.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -105,7 +106,7 @@
       "ok": true,
       "count": 20,
       "recent24h": 20,
-      "newestAt": "2026-12-02T11:33:57.000Z",
+      "newestAt": "2026-12-03T14:39:17.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -114,7 +115,7 @@
       "ok": true,
       "count": 10,
       "recent24h": 10,
-      "newestAt": "2026-12-02T12:40:00.000Z",
+      "newestAt": "2026-12-03T14:50:00.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -131,7 +132,7 @@
       "name": "한국은행 이슈노트",
       "ok": true,
       "count": 5,
-      "recent24h": 1,
+      "recent24h": 0,
       "newestAt": "2026-12-02T03:00:00.000Z",
       "consecutiveFailures": 0
     },
@@ -157,7 +158,7 @@
       "id": "ecb-blog",
       "name": "ECB 블로그",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "recent24h": 0,
       "newestAt": "2026-12-01T10:00:00.000Z",
       "consecutiveFailures": 0
@@ -177,7 +178,7 @@
       "ok": true,
       "count": 50,
       "recent24h": 2,
-      "newestAt": "2026-12-02T00:00:00.000Z",
+      "newestAt": "2026-12-03T00:00:00.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -186,16 +187,16 @@
       "ok": true,
       "count": 100,
       "recent24h": 61,
-      "newestAt": "2026-12-02T09:45:51.000Z",
+      "newestAt": "2026-12-03T15:35:19.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "ai-automation",
       "name": "AI 검색: 업무 자동화",
       "ok": true,
-      "count": 14,
-      "recent24h": 1,
-      "newestAt": "2026-12-01T21:05:16.000Z",
+      "count": 20,
+      "recent24h": 6,
+      "newestAt": "2026-12-03T12:46:00.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -203,21 +204,21 @@
       "name": "AI 검색: 도입·활용 사례",
       "ok": true,
       "count": 100,
-      "recent24h": 29,
-      "newestAt": "2026-12-02T11:14:00.000Z",
+      "recent24h": 54,
+      "newestAt": "2026-12-03T12:32:54.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "kr-institute-reports",
       "name": "국내 연구소 보고서 뉴스",
       "ok": true,
-      "count": 3,
+      "count": 0,
       "recent24h": 0,
-      "newestAt": "2026-12-02T02:59:39.000Z",
+      "newestAt": "2026-12-03T09:00:00.000Z",
       "consecutiveFailures": 0
     }
   ],
-  "latestCount": 1176,
+  "latestCount": 1112,
   "migrations": [
     "aitimes-kst",
     "kst-months-first-seen"
