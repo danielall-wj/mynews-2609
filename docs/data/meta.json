@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T18:59:52.637Z",
+  "lastUpdated": "2026-12-17T23:38:19.010Z",
   "feeds": [
     {
       "id": "aitimes",
@@ -7,7 +7,7 @@
       "ok": true,
       "count": 50,
       "recent24h": 44,
-      "newestAt": "2026-12-17T09:23:59.000Z",
+      "newestAt": "2026-12-17T22:00:00.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -33,26 +33,25 @@
       "name": "매일경제 경제",
       "ok": true,
       "count": 50,
-      "recent24h": 45,
-      "newestAt": "2026-12-17T11:27:29.000Z",
+      "recent24h": 44,
+      "newestAt": "2026-12-17T22:04:55.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "hankyung-economy",
       "name": "한국경제",
-      "ok": true,
-      "count": 50,
-      "recent24h": 50,
+      "ok": false,
+      "error": "HTTP 403",
       "newestAt": "2026-12-17T15:47:48.000Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "id": "fed-press",
       "name": "미 연준 보도자료",
       "ok": true,
-      "count": 15,
-      "recent24h": 2,
-      "newestAt": "2026-12-17T16:00:00.000Z",
+      "count": 16,
+      "recent24h": 3,
+      "newestAt": "2026-12-17T20:30:00.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -60,7 +59,7 @@
       "name": "플래텀",
       "ok": true,
       "count": 30,
-      "recent24h": 30,
+      "recent24h": 29,
       "newestAt": "2026-12-17T06:37:51.000Z",
       "consecutiveFailures": 0
     },
@@ -69,35 +68,35 @@
       "name": "Tubefilter",
       "ok": true,
       "count": 12,
-      "recent24h": 5,
-      "newestAt": "2026-12-17T00:13:52.000Z",
+      "recent24h": 6,
+      "newestAt": "2026-12-17T23:31:46.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "youtube-blog",
       "name": "YouTube 공식 블로그",
       "ok": true,
-      "count": 12,
-      "recent24h": 0,
-      "newestAt": "2026-12-16T17:00:00.000Z",
+      "count": 14,
+      "recent24h": 1,
+      "newestAt": "2026-12-17T19:00:00.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "weather-news",
       "name": "날씨 뉴스",
       "ok": true,
-      "count": 46,
+      "count": 52,
       "recent24h": 8,
-      "newestAt": "2026-12-17T16:40:41.000Z",
+      "newestAt": "2026-12-17T22:35:16.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "gov-support",
       "name": "정부지원정책",
       "ok": true,
-      "count": 97,
-      "recent24h": 5,
-      "newestAt": "2026-12-17T05:41:27.000Z",
+      "count": 79,
+      "recent24h": 4,
+      "newestAt": "2026-12-17T07:54:55.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -106,7 +105,7 @@
       "ok": true,
       "count": 20,
       "recent24h": 20,
-      "newestAt": "2026-12-17T17:38:55.000Z",
+      "newestAt": "2026-12-17T22:38:33.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -115,7 +114,7 @@
       "ok": true,
       "count": 10,
       "recent24h": 10,
-      "newestAt": "2026-12-17T17:10:00.000Z",
+      "newestAt": "2026-12-17T22:30:00.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -186,8 +185,8 @@
       "name": "AI 검색: 에이전트",
       "ok": true,
       "count": 100,
-      "recent24h": 38,
-      "newestAt": "2026-12-17T15:34:00.000Z",
+      "recent24h": 27,
+      "newestAt": "2026-12-17T21:52:19.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -195,8 +194,8 @@
       "name": "AI 검색: 업무 자동화",
       "ok": true,
       "count": 31,
-      "recent24h": 7,
-      "newestAt": "2026-12-17T04:33:00.000Z",
+      "recent24h": 6,
+      "newestAt": "2026-12-17T05:22:23.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -218,7 +217,7 @@
       "consecutiveFailures": 0
     }
   ],
-  "latestCount": 1101,
+  "latestCount": 1118,
   "migrations": [
     "aitimes-kst",
     "kst-months-first-seen"
