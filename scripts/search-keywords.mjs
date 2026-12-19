@@ -11,6 +11,12 @@ export const SEARCH_GROUPS = [
     phrases: ["AI 에이전트", "에이전틱 AI", "AI 비서"],
   },
   {
+    id: "ai-local",
+    name: "AI 검색: 로컬 AI",
+    category: "AI 활용",
+    phrases: ["로컬 AI", "온디바이스 AI", "로컬 LLM", "온디바이스 LLM"],
+  },
+  {
     id: "ai-automation",
     name: "AI 검색: 업무 자동화",
     category: "AI 활용",
@@ -39,6 +45,7 @@ export const SEARCH_GROUPS = [
 // contains one of the terms. Matching is case-insensitive substring.
 export const TAGS = {
   "AI 에이전트": ["에이전트", "에이전틱", "agent", "agentic"],
+  "로컬 AI": ["로컬 ai", "로컬 llm", "온디바이스", "on-device", "local ai", "local llm", "ollama", "llama.cpp"],
   "업무 자동화": ["자동화", "automation", "워크플로", "workflow", "rpa"],
   "생성형 AI": ["생성형", "generative", "llm", "챗gpt", "chatgpt", "클로드", "claude", "제미나이", "gemini"],
   MCP: ["mcp", "model context protocol"],
