@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-19T05:08:54.098Z",
+  "lastUpdated": "2026-12-19T12:01:36.044Z",
   "feeds": [
     {
       "id": "aitimes",
       "name": "AI타임스",
       "ok": true,
       "count": 50,
-      "recent24h": 31,
-      "newestAt": "2026-12-19T03:10:06.000Z",
+      "recent24h": 24,
+      "newestAt": "2026-12-19T11:22:01.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "ok": true,
-      "count": 64,
-      "recent24h": 3,
+      "count": 63,
+      "recent24h": 0,
       "newestAt": "2026-12-18T11:30:00.000Z",
       "consecutiveFailures": 0
     },
@@ -33,8 +33,8 @@
       "name": "매일경제 경제",
       "ok": true,
       "count": 50,
-      "recent24h": 27,
-      "newestAt": "2026-12-19T04:31:18.000Z",
+      "recent24h": 9,
+      "newestAt": "2026-12-19T09:20:36.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -42,8 +42,8 @@
       "name": "한국경제",
       "ok": true,
       "count": 50,
-      "recent24h": 50,
-      "newestAt": "2026-12-19T04:00:01.000Z",
+      "recent24h": 12,
+      "newestAt": "2026-12-19T09:00:02.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -60,8 +60,8 @@
       "name": "플래텀",
       "ok": true,
       "count": 30,
-      "recent24h": 0,
-      "newestAt": "2026-12-18T02:51:57.000Z",
+      "recent24h": 1,
+      "newestAt": "2026-12-19T04:11:30.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -86,19 +86,18 @@
       "id": "weather-news",
       "name": "날씨 뉴스",
       "ok": true,
-      "count": 40,
+      "count": 37,
       "recent24h": 8,
-      "newestAt": "2026-12-19T04:01:47.000Z",
+      "newestAt": "2026-12-19T09:20:34.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "gov-support",
       "name": "정부지원정책",
-      "ok": true,
-      "count": 79,
-      "recent24h": 7,
+      "ok": false,
+      "error": "HTTP 429",
       "newestAt": "2026-12-19T04:55:46.000Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "id": "geeknews",
@@ -106,7 +105,7 @@
       "ok": true,
       "count": 20,
       "recent24h": 20,
-      "newestAt": "2026-12-19T04:33:02.000Z",
+      "newestAt": "2026-12-19T11:02:13.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -115,16 +114,16 @@
       "ok": true,
       "count": 10,
       "recent24h": 10,
-      "newestAt": "2026-12-19T03:50:00.000Z",
+      "newestAt": "2026-12-19T10:50:00.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "github-trending",
       "name": "GitHub Trending",
       "ok": true,
-      "count": 11,
-      "recent24h": 2,
-      "newestAt": "2026-12-18T12:42:35.816Z",
+      "count": 13,
+      "recent24h": 6,
+      "newestAt": "2026-12-19T12:01:36.044Z",
       "consecutiveFailures": 0
     },
     {
@@ -168,7 +167,7 @@
       "name": "뉴욕연준 Liberty Street",
       "ok": true,
       "count": 8,
-      "recent24h": 1,
+      "recent24h": 0,
       "newestAt": "2026-12-18T12:00:00.000Z",
       "consecutiveFailures": 0
     },
@@ -184,18 +183,17 @@
     {
       "id": "ai-agents",
       "name": "AI 검색: 에이전트",
-      "ok": true,
-      "count": 100,
-      "recent24h": 35,
+      "ok": false,
+      "error": "HTTP 429",
       "newestAt": "2026-12-19T03:02:02.000Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "id": "ai-automation",
       "name": "AI 검색: 업무 자동화",
       "ok": true,
-      "count": 35,
-      "recent24h": 14,
+      "count": 31,
+      "recent24h": 8,
       "newestAt": "2026-12-19T01:00:00.000Z",
       "consecutiveFailures": 0
     },
@@ -204,21 +202,21 @@
       "name": "AI 검색: 도입·활용 사례",
       "ok": true,
       "count": 100,
-      "recent24h": 8,
-      "newestAt": "2026-12-18T10:24:25.000Z",
+      "recent24h": 2,
+      "newestAt": "2026-12-19T08:45:10.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "kr-institute-reports",
       "name": "국내 연구소 보고서 뉴스",
       "ok": true,
-      "count": 13,
-      "recent24h": 1,
+      "count": 12,
+      "recent24h": 0,
       "newestAt": "2026-12-19T03:43:30.000Z",
       "consecutiveFailures": 0
     }
   ],
-  "latestCount": 1149,
+  "latestCount": 1055,
   "migrations": [
     "aitimes-kst",
     "kst-months-first-seen"
