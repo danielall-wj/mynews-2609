@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-26T05:50:50.619Z",
+  "lastUpdated": "2026-12-26T12:59:32.273Z",
   "feeds": [
     {
       "id": "aitimes",
       "name": "AI타임스",
       "ok": true,
       "count": 50,
-      "recent24h": 15,
-      "newestAt": "2026-12-26T02:41:02.000Z",
+      "recent24h": 20,
+      "newestAt": "2026-12-26T11:52:36.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -33,8 +33,8 @@
       "name": "매일경제 경제",
       "ok": true,
       "count": 50,
-      "recent24h": 16,
-      "newestAt": "2026-12-26T05:41:31.000Z",
+      "recent24h": 8,
+      "newestAt": "2026-12-26T08:02:45.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -42,8 +42,8 @@
       "name": "한국경제",
       "ok": true,
       "count": 50,
-      "recent24h": 37,
-      "newestAt": "2026-12-26T05:00:06.000Z",
+      "recent24h": 19,
+      "newestAt": "2026-12-26T11:00:02.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -61,7 +61,7 @@
       "ok": true,
       "count": 30,
       "recent24h": 0,
-      "newestAt": "2026-12-24T19:52:25.000Z",
+      "newestAt": "2026-12-25T05:15:51.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -86,9 +86,9 @@
       "id": "weather-news",
       "name": "날씨 뉴스",
       "ok": true,
-      "count": 51,
-      "recent24h": 3,
-      "newestAt": "2026-12-26T02:53:08.000Z",
+      "count": 56,
+      "recent24h": 6,
+      "newestAt": "2026-12-26T12:30:00.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -96,8 +96,8 @@
       "name": "정부지원정책",
       "ok": true,
       "count": 95,
-      "recent24h": 5,
-      "newestAt": "2026-12-26T01:33:00.000Z",
+      "recent24h": 3,
+      "newestAt": "2026-12-26T04:44:43.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -106,7 +106,7 @@
       "ok": true,
       "count": 20,
       "recent24h": 20,
-      "newestAt": "2026-12-26T04:32:20.000Z",
+      "newestAt": "2026-12-26T10:34:42.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -115,16 +115,16 @@
       "ok": true,
       "count": 10,
       "recent24h": 10,
-      "newestAt": "2026-12-26T04:40:00.000Z",
+      "newestAt": "2026-12-26T11:40:00.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "github-trending",
       "name": "GitHub Trending",
       "ok": true,
-      "count": 18,
-      "recent24h": 7,
-      "newestAt": "2026-12-25T13:43:49.971Z",
+      "count": 14,
+      "recent24h": 10,
+      "newestAt": "2026-12-26T12:59:32.273Z",
       "consecutiveFailures": 0
     },
     {
@@ -186,15 +186,15 @@
       "name": "AI 검색: 에이전트",
       "ok": true,
       "count": 100,
-      "recent24h": 12,
-      "newestAt": "2026-12-26T04:46:22.000Z",
+      "recent24h": 9,
+      "newestAt": "2026-12-26T08:10:47.000Z",
       "consecutiveFailures": 0
     },
     {
       "id": "ai-local",
       "name": "AI 검색: 로컬 AI",
       "ok": true,
-      "count": 50,
+      "count": 51,
       "recent24h": 4,
       "newestAt": "2026-12-26T02:05:59.000Z",
       "consecutiveFailures": 0
@@ -203,9 +203,9 @@
       "id": "ai-automation",
       "name": "AI 검색: 업무 자동화",
       "ok": true,
-      "count": 17,
-      "recent24h": 1,
-      "newestAt": "2026-12-25T12:20:16.000Z",
+      "count": 18,
+      "recent24h": 0,
+      "newestAt": "2026-12-24T22:29:43.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -213,8 +213,8 @@
       "name": "AI 검색: 도입·활용 사례",
       "ok": true,
       "count": 100,
-      "recent24h": 0,
-      "newestAt": "2026-12-25T01:49:59.000Z",
+      "recent24h": 1,
+      "newestAt": "2026-12-26T08:36:54.000Z",
       "consecutiveFailures": 0
     },
     {
@@ -227,7 +227,7 @@
       "consecutiveFailures": 0
     }
   ],
-  "latestCount": 941,
+  "latestCount": 789,
   "migrations": [
     "aitimes-kst",
     "kst-months-first-seen"
